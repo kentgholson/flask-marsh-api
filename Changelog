@@ -1,0 +1,11 @@
+2018-10-10  kent
+
+	* Support Peewee 3 (for Peewee2 use version 1.19.5)
+
+2016-03-29  kent
+
+	* Support Peewee
+
+2016-03-25  kent
+
+	* First public release
